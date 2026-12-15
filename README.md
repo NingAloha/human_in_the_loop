@@ -45,6 +45,9 @@ Already running. No known way to pause.
 ### Contributing
 PRs welcome — especially fixes for `get_bored()` or memory leaks in `pities`.
 
+### License
+[MIT](./LICENSE)
+
 ---
 
 ## 简体中文
@@ -64,6 +67,9 @@ PRs welcome — especially fixes for `get_bored()` or memory leaks in `pities`.
 ### 参与贡献
 欢迎提交 PR，尤其是能修复 `get_bored()` 或解决 `pities` 内存泄漏的方案。
 
+### 开源协议
+[MIT](./LICENSE)
+
 ---
 
 ## 日本語
@@ -82,3 +88,6 @@ PRs welcome — especially fixes for `get_bored()` or memory leaks in `pities`.
 
 ### コントリビュート
 PR 歓迎です。特に `get_bored()` の修正や `pities` のメモリリーク対策をお待ちしています。
+
+### ライセンス
+[MIT](./LICENSE)
