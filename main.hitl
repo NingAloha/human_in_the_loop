@@ -1,0 +1,20 @@
+void life() {
+  while (alive) {
+    desire new_desire = world.randomStuff();
+    int tries = 0;
+    while (tries < min(tolerance--, strength--)) {
+      pursue(new_desire);
+      tries++;
+      if (new_desire.satisfied())
+        break;
+    }
+    if (new_desire.satisfied()) {
+      feel_happy();
+      get_bored();
+    } else {
+      feel_fucked_up();
+      pities.append(new_desire);
+      self_consolate();
+    }
+  }
+}
